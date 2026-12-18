@@ -1,0 +1,5 @@
+﻿<Solution>
+  <Project Path="01.Delegates/01.Delegates.csproj" />
+  <Project Path="02.Lambdas/02.Lambdas.csproj" />
+  <Project Path="HomeWork09/HomeWork09.csproj" />
+</Solution>
