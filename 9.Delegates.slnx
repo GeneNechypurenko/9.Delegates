@@ -1,5 +1,6 @@
-﻿<Solution>
+<Solution>
   <Project Path="01.Delegates/01.Delegates.csproj" />
   <Project Path="02.Lambdas/02.Lambdas.csproj" />
   <Project Path="HomeWork09/HomeWork09.csproj" />
+  <Project Path="HW10Solution/HW10Solution.csproj" Id="ad0452ac-b0d1-455a-abff-a5182d7f81a7" />
 </Solution>
